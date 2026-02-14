@@ -11,4 +11,4 @@ while True:
     vr = gp.input(ir_right)
     vl = gp.input(ir_left)
 
-    
+    kgdigdigigsd
